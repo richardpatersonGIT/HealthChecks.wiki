@@ -6,7 +6,7 @@ The goal of the Healthchecks project is to create a system whereby a set of heal
 
 The project currently consists of the following components - 
 
-* Data model
+* Data model 
 * EG project to build base tables
 * Excel sheet for maintaining Onboarding information
 * SAS code to process the schedule and create the required scripts. 
