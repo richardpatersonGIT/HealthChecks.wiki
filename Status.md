@@ -1,2 +1,2 @@
-added a single 'onboarding' tab to spreadsheet. This will act as a data capture tool, temporarily unit a web interface has been built. 
+added a single 'onboarding' tab to spreadsheet. This will act as a temporary data capture tool. Evenually this will be replaced with a Web interface, the fields being filled by the CDM datamodel.  
 Started building DI Studio code to read in the source data. 
